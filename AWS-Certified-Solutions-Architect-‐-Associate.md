@@ -28,8 +28,18 @@ Amazon S3는 수명 주기 동안 데이터를 관리하는 기능도 제공합�
 설정되면 애플리케이션을 변경하지 않고도 데이터가 자동으로 다른 스토리지 클래스로 
 전송됩니다. 
 [docs](https://aws.amazon.com/getting-started/hands-on/getting-started-using-amazon-s3-intelligent-tiering/?nc1=h_ls)
+   예측할 수 없는 패턴 = S3 Intelligent Tiering.
+
+## Amazon S3 Glacier Deep Archive
+- Amazon S3 Glacier Deep Archive는 거의 액세스하지 않고 몇 시간의 
+검색 시간이 허용되는 데이터의 장기 보존을 위한 안전하고 내구성이 있으며 매우 저렴한 
+Amazon S3 스토리지 클래스입니다. Amazon S3에서 가장 저렴한 스토리지 옵션이므로 
+1개월 후에 액세스하지 않는 백업 파일을 저장하는 데 비용 효율적인 선택입니다. S3 수명 
+주기 구성을 사용하여 1개월 후에 객체를 S3 Standard에서 S3 Glacier Deep Archive로 
+자동 전환할 수 있습니다. 이렇게 하면 자주 액세스하지 않는 백업 파일의 저장 비용이 
+최소화됩니다. 
  
-예측할 수 없는 패턴 = S3 Intelligent Tiering.
+1개월 이후 파일에 접근하지 않음 = S3 Glacier Deep Archive
 
 # AWS EBS/EFS
 - EBS와 EFS의 가장 큰 차이점 중 하나는 EBS는 단일 AZ안에서만 접근이 가능한 저장소인 반면, EFS 는 다중 AZ 안에서도 접근이 가능한 저장소라는 점
