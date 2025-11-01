@@ -44,3 +44,6 @@
 - 시각화 = Quicksight
 - 기본적으로 Amazon QuickSight 의 대시보드는 누구와도 공유되지 않으며 소유자만 액세스할 수 있습니다. 그러나 대시보드를 게시한 후에는 QuickSight 계정의 다른 사용자 
   또는 그룹과 공유할 수 있습니다. [docs](https://docs.aws.amazon.com/quicksight/latest/user/sharing-a-dashboard.html)
+- Amazon QuickSight 는 PostgreSQL 용 Amazon S3 및 Amazon RDS 를 비롯한 다양한 데이터 소스에서 대화형 대시보드 및 보고서를 생성할 수 있는 데이터 시각화 서비스입니
+  다. 모든 데이터 소스를 연결하고 QuickSight 에서 새 데이터 세트를 만든 다음 대시보드를 게시하여 데이터를 시각화할 수 있습니다. 또한 적절한 사용자 및 그룹과 대시보드  
+  를 공유하고 IAM 역할 및 권한을 사용하여 액세스 수준을 제어할 수 있습니다.
