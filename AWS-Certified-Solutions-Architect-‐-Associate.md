@@ -103,3 +103,9 @@ https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html
 AWS 리소스 구성을 지속적으로 모니터링 및 기록하고, 원하는 구성을 기준으로 기록된 
 구성을 자동으로 평가해 줍니다.  
 https://aws.amazon.com/ko/config/
+- Amazon S3 버킷에 무단 구성 변경이 없도록 하려면 솔루션 설계자가 적절한 규칙으로 
+AWS Config를 켜야 합니다. AWS Config는 사용자가 업계 표준 및 내부 정책을 준수하는지 
+AWS 리소스 구성을 감사하고 평가할 수 있는 서비스입니다. 리소스가 서로 어떻게 
+관련되어 있는지에 대한 정보를 포함하여 리소스 및 해당 구성에 대한 자세한 보기를 
+제공합니다. 적절한 규칙으로 AWS Config 를 켜면 사용자는 Amazon S3 버킷에 대한 무단 
+구성 변경을 식별하고 수정할 수 있습니다.
