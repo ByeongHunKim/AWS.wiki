@@ -97,3 +97,9 @@ Explorer 비용 및 사용량 보고서 또는 Cost Explorer RI 보고서를 사
 있습니다. 비용 탐색기를 사용하여 추가 조사가 필요한 영역을 식별하고 비용을 이해하는 
 데 사용할 수 있는 추세를 볼 수 있습니다. 
 https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html
+
+# AWS Config
+- AWS Config는 AWS 리소스 구성을 측정, 감사 및 평가할 수 있는 서비스입니다. Config는 
+AWS 리소스 구성을 지속적으로 모니터링 및 기록하고, 원하는 구성을 기준으로 기록된 
+구성을 자동으로 평가해 줍니다.  
+https://aws.amazon.com/ko/config/
