@@ -33,4 +33,4 @@
 
 # Network Firewall
 - 회사가 프로덕션 VPC 로 들어오고 나가는 트래픽을 보호하는 솔루션을 구현
-   - AWS Network Firewall 을 사용하면 VPC 경계에서 네트워크 트래픽을 필터링할 수 있음
+   - AWS Network Firewall 을 사용하면 VPC 경계에서 네트워크 트래픽을 필터링할 수 있음 [network firewall docs](https://docs.aws.amazon.com/ko_kr/vpc/latest/userguide/network-firewall.html)
