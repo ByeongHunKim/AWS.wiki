@@ -27,8 +27,7 @@ Glacier Deep Archive). 기존 AWS 리전에서 충족할 수 없는 데이터 �
 Amazon S3는 수명 주기 동안 데이터를 관리하는 기능도 제공합니다. S3 수명 주기 정책이 
 설정되면 애플리케이션을 변경하지 않고도 데이터가 자동으로 다른 스토리지 클래스로 
 전송됩니다. 
-https://aws.amazon.com/getting-started/hands-on/getting-started-using-amazon-s3-in
- telligent-tiering/?nc1=h_ls 
+[docs](https://aws.amazon.com/getting-started/hands-on/getting-started-using-amazon-s3-intelligent-tiering/?nc1=h_ls)
  
 예측할 수 없는 패턴 = S3 Intelligent Tiering.
 
