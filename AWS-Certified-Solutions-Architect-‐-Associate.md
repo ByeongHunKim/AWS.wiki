@@ -27,3 +27,6 @@
 - 다중 리전 애플리케이션에 필수 리전의 복제된 암호에 대한 액세스 권한을 부여하고 Secrets Manager 를 사용하여 복제본이 기본 암호와 동기화된 상태를 유지할 수 있습니다. 
   Secrets Manager 를 사용하면 데이터베이스 자격 증명, API 키 및 기타 비밀을 포함한 비밀을 저장, 검색, 관리 및 교체할 수 있습니
   다. [Secrets Manager docs](https://aws.amazon.com/ko/blogs/security/how-to-replicate-secrets-aws-secrets-manager-multiple-regions/)
+
+# RDS
+- Aurora 는 자동으로 3개의 AZ에 6개의 복제본을 생성. 이러한 복제본은 읽기 부하 분산 효과가 있음.
