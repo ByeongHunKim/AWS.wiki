@@ -34,3 +34,8 @@
 # Network Firewall
 - 회사가 프로덕션 VPC 로 들어오고 나가는 트래픽을 보호하는 솔루션을 구현
    - AWS Network Firewall 을 사용하면 VPC 경계에서 네트워크 트래픽을 필터링할 수 있음 [network firewall docs](https://docs.aws.amazon.com/ko_kr/vpc/latest/userguide/network-firewall.html)
+
+# Firewall Manager 
+- AWS Organization 의 여러 계정과 애플리케이션에서 방화벽 규칙을 중앙에서 구성 및 관리할 수 있는 보안 관리 서비스입니다. AWS Firewall Manager를 사용하면 조직의 여   
+  러 계정 및 리소스에 대한 AWS WAF 규칙, AWS Shield Advanced 보호, Amazon Virtual Private Cloud(VPC) 보안 그룹 및 AWS Network Firewall 및 Amazon Route 53 
+  Resolver DNS Firewall 규칙을 중앙에서 구성할 수 있습니다. [firewall manager docs](https://aws.amazon.com/ko/firewall-manager/faqs/)
