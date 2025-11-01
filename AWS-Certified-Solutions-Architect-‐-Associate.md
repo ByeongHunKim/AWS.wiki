@@ -1,7 +1,7 @@
 
-# S3
+# AWS S3
 
-## S3 File Gateway
+## AWS S3 File Gateway
 - Amazon S3 파일 게이트웨이를 생성하여 회사의 스토리지 공간을 확장합니다. S3 수명 주기 정책을 생성하여 7일 후에 데이터를 S3 Glacier Deep Archive로 전환합니다. 
    - 사용 가능한 스토리지 공간을 늘림 = Storage Gateway.
    - 스토리지 게이트웨이는 온프레미스 스토리지와 AWS 스토리지를 합쳐 사실상 무제한의 스토리지를 향유하는 것을 목적으로 하는 서비스
@@ -12,30 +12,35 @@
      자동 전환할 수 있는 S3 수명 주기 정책을 지원합니다. 이 솔루션은 짧은 대기 시간 액세스를 유지하면서 회사의 사용 가능한 저장 공간을 늘리는 요구 사항을 충족합니다. 
      가장 최근에 액세스한 파일에 저장하고 파일 수명 주기 관리를 제공하여 향후 스토리지 문제를 방지합니다. 
 
-# EBS/EFS
+# AWS EBS/EFS
 - EBS와 EFS의 가장 큰 차이점 중 하나는 EBS는 단일 AZ안에서만 접근이 가능한 저장소인 반면, EFS 는 다중 AZ 안에서도 접근이 가능한 저장소라는 점
 
-# Snowball Edge
+# AWS Snowball Edge
 - AWS Snowball 및 AWS Snowball Edge 는 기존 저장소에서 네트워크 대역폭이 충분하지 않을 때, 대용량 데이터 세트를 클라우드로 이전하는데 도움이 됩니다. Snowball 장치는 80TB, Snowball Edge 는 100TB 까지 한번에 이동 가능합니다. [snowball edge docs](https://aws.amazon.com/ko/blogs/korea/aws-snowball-and-aws-snowball-edge-available-in-asia-pacific-seoul-region/)
 - Snowball 과 Snowball Edge 의 기본적인 차이점은 제공하는 용량입니다. Snowball 은 총 50TB 또는 80TB를 제공하며 그 중 42TB 또는 72TB를 사용할 수 있고 Amazon Snowball Edge 는 100TB를 제공하며 그 중 83TB를 사용할 수 있습니다.
 
-# SQS
+# AWS SQS
 - SQS Queue 로 갑작스레 작업이 몰려도 추후 처리하도록 보관 가능. Auto Scaling 그룹으로 여러 EC2 인스턴스의 확장/축소를 적절하게 지원
 - 주문이 접수된 순서대로 처리되도록 하기 위한 최상의 솔루션은 Amazon SQS FIFO(선입선출) 대기열을 사용하는 것
 
-# Secrets Manager
+# AWS Secrets Manager
 - 다중 리전 애플리케이션에 필수 리전의 복제된 암호에 대한 액세스 권한을 부여하고 Secrets Manager 를 사용하여 복제본이 기본 암호와 동기화된 상태를 유지할 수 있습니다. 
   Secrets Manager 를 사용하면 데이터베이스 자격 증명, API 키 및 기타 비밀을 포함한 비밀을 저장, 검색, 관리 및 교체할 수 있습니
   다. [Secrets Manager docs](https://aws.amazon.com/ko/blogs/security/how-to-replicate-secrets-aws-secrets-manager-multiple-regions/)
 
-# RDS
+# AWS RDS
 - Aurora 는 자동으로 3개의 AZ에 6개의 복제본을 생성. 이러한 복제본은 읽기 부하 분산 효과가 있음.
 
-# Network Firewall
+# AWS Network Firewall
 - 회사가 프로덕션 VPC 로 들어오고 나가는 트래픽을 보호하는 솔루션을 구현
    - AWS Network Firewall 을 사용하면 VPC 경계에서 네트워크 트래픽을 필터링할 수 있음 [network firewall docs](https://docs.aws.amazon.com/ko_kr/vpc/latest/userguide/network-firewall.html)
 
-# Firewall Manager 
+# AWS Firewall Manager 
 - AWS Organization 의 여러 계정과 애플리케이션에서 방화벽 규칙을 중앙에서 구성 및 관리할 수 있는 보안 관리 서비스입니다. AWS Firewall Manager를 사용하면 조직의 여   
   러 계정 및 리소스에 대한 AWS WAF 규칙, AWS Shield Advanced 보호, Amazon Virtual Private Cloud(VPC) 보안 그룹 및 AWS Network Firewall 및 Amazon Route 53 
   Resolver DNS Firewall 규칙을 중앙에서 구성할 수 있습니다. [firewall manager docs](https://aws.amazon.com/ko/firewall-manager/faqs/)
+
+# AWS Quicksight
+- 시각화 = Quicksight
+- 기본적으로 Amazon QuickSight 의 대시보드는 누구와도 공유되지 않으며 소유자만 액세스할 수 있습니다. 그러나 대시보드를 게시한 후에는 QuickSight 계정의 다른 사용자 
+  또는 그룹과 공유할 수 있습니다. [docs](https://docs.aws.amazon.com/quicksight/latest/user/sharing-a-dashboard.html)
