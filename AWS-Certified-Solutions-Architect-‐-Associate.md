@@ -132,6 +132,7 @@ https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch-dashbo
 
 # AWS Kinesis Data Streams
 - 피크 시간에 수십만 명의 사용자에게 서비스 제공 = Kinesis 사용
+- 수 천 개의 Edge 장치로부터 경고 수집 및 저장 = Kinesis 사용
 -  Amazon Kinesis Data Streams를 사용하면 특수 요구에 맞춰 스트리밍 데이터를 처리 
 또는 분석하는 사용자 지정 애플리케이션을 구축할 수 있습니다. 수십 만개의 소스에서 
 클릭 스트림, 애플리케이션 로그, 소셜 미디어와 같은 다양한 유형의 데이터를 Kinesis 
