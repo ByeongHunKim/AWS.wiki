@@ -1,3 +1,8 @@
+# AWS EC2
+- 예약 인스턴스(RI)는 1 년 또는 3 년 기간으로 약정하는 경우 EC2 사용 요금을 상당히 
+할인해 주는 EC2 상품
+- 
+
 
 # AWS S3
 
@@ -39,7 +44,7 @@ Amazon S3 스토리지 클래스입니다. Amazon S3에서 가장 저렴한 스�
 자동 전환할 수 있습니다. 이렇게 하면 자주 액세스하지 않는 백업 파일의 저장 비용이 
 최소화됩니다. 
  
-1개월 이후 파일에 접근하지 않음 = S3 Glacier Deep Archive
+1개월 이후 파일에 접근하지 않음 = S3 Glacier Deep Archive  Amazon S3 Glacier Deep Archive 는 콜드 스토리지
 
 # AWS EBS/EFS
 - EBS와 EFS의 가장 큰 차이점 중 하나는 EBS는 단일 AZ안에서만 접근이 가능한 저장소인 반면, EFS 는 다중 AZ 안에서도 접근이 가능한 저장소라는 점
