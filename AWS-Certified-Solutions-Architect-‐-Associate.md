@@ -152,3 +152,14 @@ IT 로그 및 위치 추적 이벤트와 같은 수십만 개의 소스에서 �
 Balancing(ELB), Amazon CloudFront, AWS Global Accelerator 및 Amazon Route 53 요금 
 보호를 제공합니다.
 
+# AWS AppFlow
+- Amazon AppFlow 는 Salesforce, SAP, Zendesk, Slack 및 ServiceNow 와 같은 
+SaaS(Software-as-a-Service) 애플리케이션과 Amazon S3 및 Amazon Redshift 와 같은 
+AWS 서비스 간에 데이터를 안전하게 전송할 수 있는 완전 관리형 통합 서비스입니다. 클릭 
+몇 번이면 됩니다. 
+https://aws.amazon.com/appflow/ 
+- SaaS = Appflow. Appflow 는 완전 관리형 통합 서비스이기 때문에 운영 오버헤드가 적음. 
+Amazon AppFlow 는 클릭 몇 번으로 Salesforce, Marketo, Slack 및 ServiceNow 와 같은 
+SaaS(Software-as-a-Service) 애플리케이션과 Amazon S3 및 Amazon Redshift 와 같은 
+AWS 서비스 간에 데이터를 안전하게 전송할 수 있게 해 주는 완전관리형 통합 서비스. 
+https://aws.amazon.com/ko/appflow/faqs/
