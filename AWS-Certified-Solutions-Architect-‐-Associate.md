@@ -139,3 +139,11 @@ https://aws.amazon.com/ko/kinesis/data-streams/faqs/?nc=sn&loc=6
 KDS 는 웹사이트 클릭 스트림, 데이터베이스 이벤트 스트림, 금융 거래, 소셜 미디어 피드, 
 IT 로그 및 위치 추적 이벤트와 같은 수십만 개의 소스에서 초당 기가바이트의 데이터를 
 지속적으로 캡처할 수 있습니다.
+
+# AWS Shield Advanced
+- AWS Shield Advanced 는 정교한 대규모 DDoS 공격에 대한 추가 보호 및 완화, 
+실시간에 가까운 공격에 대한 가시성, 웹 애플리케이션 방화벽 AWS WAF 와의 통합을 
+제공합니다. DDoS 관련 급증 시 Amazon Elastic Compute Cloud(EC2), Elastic Load 
+Balancing(ELB), Amazon CloudFront, AWS Global Accelerator 및 Amazon Route 53 요금 
+보호를 제공합니다.
+
