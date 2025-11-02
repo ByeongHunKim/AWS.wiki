@@ -163,3 +163,14 @@ Amazon AppFlow 는 클릭 몇 번으로 Salesforce, Marketo, Slack 및 ServiceNo
 SaaS(Software-as-a-Service) 애플리케이션과 Amazon S3 및 Amazon Redshift 와 같은 
 AWS 서비스 간에 데이터를 안전하게 전송할 수 있게 해 주는 완전관리형 통합 서비스. 
 https://aws.amazon.com/ko/appflow/faqs/
+
+# AWS Direct Connect
+- Direct Connect는 전용선을 통과하기 때문에 인터넷에 전송중인 데이터가 노출되지 
+않음
+- 회사의 온프레미스 애플리케이션에 대한 대역폭 제한 문제를 해결하고 내부 사용자 연결에 
+대한 영향을 최소화하려면 이 새로운 연결을 통해 백업 트래픽을 전달하도록 새로운 AWS 
+Direct Connect 연결을 설정해야 합니다. 이 솔루션은 회사의 데이터 센터와 AWS 간에 
+안전한 고속 연결을 제공하여 회사가 인터넷 대역폭을 사용하지 않고 데이터를 빠르게 
+전송할 수 있도록 합니다. 
+참조: 
+AWS Direct Connect 설명서: https://aws.amazon.com/directconnect/ 
