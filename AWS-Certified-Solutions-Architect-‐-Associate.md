@@ -125,3 +125,13 @@ Sign-On) 공급자를 지정합니다. 이 SSO 공급자 목록의 구성원인 
 Cognito 와 통합합니다. SSO 공급자는 SAML(Security Assertion Markup Language)을 
 지원해야 합니다. 
 https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch-dashboard-sharing.html
+
+# AWS Kinesis Data Streams
+- 피크 시간에 수십만 명의 사용자에게 서비스 제공 = Kinesis 사용
+-  Amazon Kinesis Data Streams를 사용하면 특수 요구에 맞춰 스트리밍 데이터를 처리 
+또는 분석하는 사용자 지정 애플리케이션을 구축할 수 있습니다. 수십 만개의 소스에서 
+클릭 스트림, 애플리케이션 로그, 소셜 미디어와 같은 다양한 유형의 데이터를 Kinesis 
+데이터 스트림에 추가할 수 있습니다. 그러면 몇 초 안에 애플리케이션에서 스트림의 해당 
+데이터를 읽고 처리할 수 있습니다. 
+https://aws.amazon.com/ko/kinesis/data-streams/faqs/?nc=sn&loc=6
+- 
