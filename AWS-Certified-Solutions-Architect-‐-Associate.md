@@ -174,3 +174,8 @@ Direct Connect 연결을 설정해야 합니다. 이 솔루션은 회사의 데�
 전송할 수 있도록 합니다. 
 참조: 
 AWS Direct Connect 설명서: https://aws.amazon.com/directconnect/ 
+
+# Amazon Macie
+- Amazon Macie는 AWS에서 PII와 같은 민감한 데이터를 자동으로 검색, 분류 및 보호하는 
+관리형 서비스입니다. S3에서 Macie를 활성화하면 업로드된 객체에서 PII를 검색할 수 
+있습니다.
