@@ -134,4 +134,8 @@ https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch-dashbo
 데이터 스트림에 추가할 수 있습니다. 그러면 몇 초 안에 애플리케이션에서 스트림의 해당 
 데이터를 읽고 처리할 수 있습니다. 
 https://aws.amazon.com/ko/kinesis/data-streams/faqs/?nc=sn&loc=6
-- 
+- Amazon Kinesis Data Streams(KDS)는 확장성과 내구성이 뛰어난 실시간 데이터 스트리밍 
+서비스입니다. 
+KDS 는 웹사이트 클릭 스트림, 데이터베이스 이벤트 스트림, 금융 거래, 소셜 미디어 피드, 
+IT 로그 및 위치 추적 이벤트와 같은 수십만 개의 소스에서 초당 기가바이트의 데이터를 
+지속적으로 캡처할 수 있습니다.
